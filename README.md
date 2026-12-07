@@ -22,7 +22,7 @@
   "chain":     ["Solidity", "Hardhat", "Foundry", "Truffle"],
   "front":     ["React", "Next.js", "Angular"],
   "back":      ["Java", "Node.js", "Kotlin", "Go", "Rust"],
-  "mission":   "Terra Aventura Radar 🔭",
+  "missions":  ["Terra Aventura Radar 🔭", "Cartable"],
   "status":    "ONLINE ▮"
 }
 ```
